@@ -1,1 +1,1 @@
-Welcome to the 4dChess wiki!
+[Understanding 4D Chess](https://github.com/wsheldon67/4dChess/wiki/Understanding-4D-Chess)
