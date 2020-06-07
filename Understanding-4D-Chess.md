@@ -1,0 +1,3 @@
+The board is divided into a grid of "big" squares each containing a grid of smaller squares.
+
+The easiest way to think of it is to picture the big squares as regular 2D boards stacked on top of each other to make a 3D board.  Boards are stacked 2 ways, vertically (up/down) and horizontally (other up/other down), which gives you the 4 dimensions - east/west, north/south, up/down and other up/other down.  Play around with the Rook and the Pawn to get a better idea of how this works.
